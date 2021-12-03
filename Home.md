@@ -6,4 +6,4 @@ Welcome to the FLYBO wiki!
 3. [Depth Camera](https://github.com/anthonybrunel/FLYBO/wiki/Depth-Camera)
 4. [Mapping](https://github.com/anthonybrunel/FLYBO/wiki/Mapping)
 5. [TSDF Mapping](https://github.com/anthonybrunel/FLYBO/wiki/TSDF-Mapping)
-6. [SplatPLanner](https://github.com/anthonybrunel/FLYBO/wiki/SplatPLanner)
+6. [SplatPlanner](https://github.com/anthonybrunel/FLYBO/wiki/SplatPlanner)

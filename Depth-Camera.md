@@ -38,7 +38,7 @@ catkin build
 
 ```roslaunch vulkan_depth_vision vizualisation_demo.launch```
 
-**Keyboard controls in Vulkan Window**
+**Keyboard controls in Vulkan window**
 
 Keys  | Action
 ----- | ------

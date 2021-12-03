@@ -1,5 +1,3 @@
-## System requirements
-
 Ubuntu (20.04) -  CMake: 3.15+ - C++14 compiler
 
 [ROS](http://wiki.ros.org/ROS/Installation) prefered Deskto-Full

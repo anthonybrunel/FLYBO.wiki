@@ -1,5 +1,5 @@
 # Install instruction
-checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
+Please checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
 
 **This packages required :**
 
@@ -22,7 +22,7 @@ catkin build
 
 ```roslaunch tsdf_mapping tsdf_mapping.launch```
 
-**Control in the Vulkan window**
+**Keyboard controls in the Vulkan window**
 
 Keys  | Action
 ------------- | -------------

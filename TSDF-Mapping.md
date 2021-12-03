@@ -4,11 +4,10 @@ checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLY
 **This packages required :**
 
 * [Depth Camera](https://github.com/anthonybrunel/FLYBO/wiki/Depth-Camera) 
-* [Mapping System](https://github.com/anthonybrunel/FLYBO/wiki/Mapping) 
 
 ```
 cd ~/WORKSPACE/src
-git clone git@github.com:anthonybrunel/tsdf_mapping.git
+git clone git@github.com:anthonybrunel/map_core.git
 ```
 
 **Do not install python3-rosdep2, install python3-rosdep**
@@ -22,11 +21,7 @@ catkin build
 # Example
 
 
-```mkdir -p path/to/tsdf_mapping/data/maze```
-
-**Mesh will be save in the maze directory**
-
-```roslaunch tsdf_mapping tsdf_mapping.launch```
+```roslaunch tsdf_mapping mapping_maze.launch```
 
 **Control in the Vulkan window**
 

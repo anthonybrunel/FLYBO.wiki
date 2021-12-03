@@ -1,0 +1,17 @@
+## System requirements
+
+Ubuntu (20.04) -  CMake: 3.15+ - C++14 compiler
+
+[ROS](http://wiki.ros.org/ROS/Installation) prefered Deskto-Full
+
+[Vulkan](https://vulkan.lunarg.com/) latest version required by [Depth Camera](https://github.com/anthonybrunel/vulkan_depth_vision)
+
+[glm](https://github.com/g-truc/glm) version 0.9.9.8 required by [Depth Camera](https://github.com/anthonybrunel/vulkan_depth_vision) & [Mapping](https://github.com/anthonybrunel/map_core)
+
+[glfw3](https://www.glfw.org/) [Depth Camera](https://github.com/anthonybrunel/vulkan_depth_vision)
+
+[Eigen3](https://eigen.tuxfamily.org/index.php?title=Main_Page) version 3.3+
+
+[PCL](https://pointclouds.org/downloads/#linux) ```sudo update && sudo apt install libpcl-dev```
+
+[OpenCV](https://opencv.org/) version 4.2 ```sudo update && sudo apt install libopencv-dev python3-opencv```

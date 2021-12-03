@@ -1,13 +1,12 @@
 # Install instruction
 checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
-This packages required :
-*[Depth Camera](https://github.com/anthonybrunel/vulkan_depth_vision) 
+
+**This packages required :**
+
+*[Depth Camera](https://github.com/anthonybrunel/FLYBO/wiki/Depth-Camera) 
 > ```git clone git@github.com:anthonybrunel/vulkan_depth_vision.git```
-* [Mapping System](https://github.com/anthonybrunel/map_core) 
+* [Mapping System](https://github.com/anthonybrunel/FLYBO/wiki/Mapping) 
 > ```git clone git@github.com:anthonybrunel/map_core.git```
-
-
-
 
 ```
 cd ~/WORKSPACE/src

@@ -1,7 +1,7 @@
 # Overview
 
-This is the rendering engine of FLYBO. The package simulate a depth camera using Vulkan SDK and feed ROS with depth image at 20Hz and points cloud of the current view.
-
+This is the rendering engine of FLYBO. The package simulate a depth camera using Vulkan SDK and feed ROS with depth image at 20Hz and points cloud.
+Basically it load an OBJ mesh and generate data based on the position/orientation of the camera or the odometry given by Gazebo RotorS Simulator
 
 # Install instruction
 Please checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)

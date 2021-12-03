@@ -14,7 +14,7 @@ wstool update
 ```
 
 
-**Do not install python3-rosdep2, install python3-rosdep**
+**Do not install python3-rosdep2, install python3-rosdep instead**
 
 ```
 cd ~/WORKSPACE

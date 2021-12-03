@@ -1,7 +1,7 @@
 # Overview
 
 This is the rendering engine of FLYBO. The package simulate a depth camera using Vulkan SDK and feed ROS topic with depth image at 20Hz and points cloud.
-Basically it load an OBJ mesh and generate data based on the position/orientation of the camera or the odometry given by Gazebo RotorS Simulator. It display a view window called Vulkan in none autonomous exploration you can navigate using Keyboard and mouse controls
+Basically, it loads an OBJ mesh and generates data based on the camera pose or the odometry given by Gazebo RotorS Simulator. On run the node displays a view window called Vulkan and in none autonomous exploration mode (parameters useUavOdom) you can navigate using Keyboard and mouse controls
 
 **The main parameters are described below:**
 

@@ -1,4 +1,4 @@
-# System requierements
+# System requierements:
 
 Ubuntu (20.04) -  CMake: 3.15+ - C++14 compiler
 

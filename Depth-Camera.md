@@ -11,7 +11,7 @@ Basically, it loads an OBJ mesh and generates data based on the camera pose or t
 > * Vertical field of view
 > * The maximum depth perception range for autonomous exploration benchmarking
 
-> The system can simulates noise in poses and depthmaps for realism.
+> The system can simulates noise in poses and depthmaps for realism tunable with a coefficient.
 
 > ROS topic:
 > * /camera/cloud

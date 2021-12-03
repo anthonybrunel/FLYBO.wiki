@@ -24,7 +24,7 @@ catkin build
 
 
 
-## Examples
+# Examples
 
 **SplatPlanner**
 ```
@@ -41,6 +41,6 @@ roslaunch splatplanner nf_maze.launch
 roslaunch splatplanner rapid_frontier_maze.launch
 ```
 
-# Example
+
 
 

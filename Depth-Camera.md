@@ -3,7 +3,7 @@
 ...
 
 # Install instruction
-checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
+Please checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
 
 
 ```
@@ -21,7 +21,7 @@ catkin build
 
 ```roslaunch vulkan_depth_vision vizualisation_demo.launch```
 
-**Control in Vulkan Window**
+**Keyboard controls in Vulkan Window**
 
 Keys  | Action
 ----- | ------

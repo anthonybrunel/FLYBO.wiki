@@ -13,3 +13,5 @@ Ubuntu (20.04) -  CMake: 3.15+ - C++14 compiler
 [PCL](https://pointclouds.org/downloads/#linux) ```sudo update && sudo apt install libpcl-dev```
 
 [OpenCV](https://opencv.org/) version 4.2 ```sudo update && sudo apt install libopencv-dev python3-opencv```
+
+[TBB](https://github.com/oneapi-src/oneTBB) version 2020.1-2 ```sudo update && sudo apt install libtbb-dev``` required by [SplatPlanner](https://github.com/anthonybrunel/splatplanner) & [Mapping](https://github.com/anthonybrunel/map_core)

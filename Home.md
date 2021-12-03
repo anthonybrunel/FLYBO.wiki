@@ -10,5 +10,5 @@ Welcome to the FLYBO wiki!
 
 ## Overview
 
-[![Framework](http://flybo.org/images/2021/10/19/Diagram-sim.png)
+![Framework](http://flybo.org/images/2021/10/19/Diagram-sim.png)
 

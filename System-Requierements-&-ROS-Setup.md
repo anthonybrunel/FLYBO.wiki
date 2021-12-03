@@ -18,6 +18,9 @@ Ubuntu (20.04) -  CMake: 3.15+ - C++14 compiler
 
 [TBB](https://github.com/oneapi-src/oneTBB) version 2020.1-2 ```sudo update && sudo apt install libtbb-dev``` required by [SplatPlanner](https://github.com/anthonybrunel/splatplanner) & [Mapping](https://github.com/anthonybrunel/map_core)
 
+[Open3D](https://github.com/isl-org/Open3D) version [0.13](https://github.com/isl-org/Open3D/releases/tag/v0.13.0) required by [TSDF Mapping](https://github.com/anthonybrunel/tsdf_mapping), build from source ([docs](http://www.open3d.org/docs/release/compilation.html)) with ```cmake .. -DBUILD_SHARED_LIBS=ON -DCMAKE_BUILD_TYPE=Release -DBUILD_CUDA_MODULE=ON  -D CMAKE_C_COMPILER=gcc-8 -D CMAKE_CXX_COMPILER=g++-8 -DGLIBCXX_USE_CXX11_ABI=ON -DBUILD_JSONCPP=ON```
+
+
 # Workspace setup:
 
 ```

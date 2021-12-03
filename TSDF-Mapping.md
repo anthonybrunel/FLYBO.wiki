@@ -3,7 +3,7 @@ checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLY
 
 **This packages required :**
 
-*[Depth Camera](https://github.com/anthonybrunel/FLYBO/wiki/Depth-Camera) 
+* [Depth Camera](https://github.com/anthonybrunel/FLYBO/wiki/Depth-Camera) 
 > ```git clone git@github.com:anthonybrunel/vulkan_depth_vision.git```
 * [Mapping System](https://github.com/anthonybrunel/FLYBO/wiki/Mapping) 
 > ```git clone git@github.com:anthonybrunel/map_core.git```

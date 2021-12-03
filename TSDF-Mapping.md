@@ -23,8 +23,7 @@ catkin build
 
 
 ```mkdir -p path/to/tsdf_mapping/data/maze```
-
-**Mesh will be save in maze directory**
+**Mesh will be save in the maze directory**
 
 ```roslaunch tsdf_mapping tsdf_mapping.launch```
 

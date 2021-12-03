@@ -23,7 +23,7 @@ catkin build
 
 ```roslaunch tsdf_mapping mapping_maze.launch```
 
-**Control in the Vulkan window**
+**Keyboard controls in the Vulkan window**
 
 Keys  | Action
 ------------- | -------------

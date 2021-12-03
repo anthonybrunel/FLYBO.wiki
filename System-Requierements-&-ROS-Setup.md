@@ -1,3 +1,5 @@
+# System requierements
+
 Ubuntu (20.04) -  CMake: 3.15+ - C++14 compiler
 
 [ROS](http://wiki.ros.org/ROS/Installation) prefered Deskto-Full
@@ -15,3 +17,14 @@ Ubuntu (20.04) -  CMake: 3.15+ - C++14 compiler
 [OpenCV](https://opencv.org/) version 4.2 ```sudo update && sudo apt install libopencv-dev python3-opencv```
 
 [TBB](https://github.com/oneapi-src/oneTBB) version 2020.1-2 ```sudo update && sudo apt install libtbb-dev``` required by [SplatPlanner](https://github.com/anthonybrunel/splatplanner) & [Mapping](https://github.com/anthonybrunel/map_core)
+
+# Workspace setup:
+
+```
+mkdir -p ~/$WORKSPACE/src
+cd ~/$WORKSPACE
+catkin init
+catkin config --extend /opt/ros/noetic
+catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release -DPYTHON_EXECUTABLE=/usr/bin/python3
+catkin config --merge-devel
+```

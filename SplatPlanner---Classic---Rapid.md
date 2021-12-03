@@ -13,6 +13,34 @@ wstool init . ./splatplanner/splatplanner_ssh.rosinstall or wstool merge -t if a
 wstool update
 ```
 
+
+**Do not install python3-rosdep2, install python3-rosdep**
+
+```
+cd ~/WORKSPACE
+rosdep install --from-paths src --ignore-src -r -y --rosdistro=noetic
+catkin build
+```
+
+
+
+## Examples
+
+**SplatPlanner**
+```
+roslaunch splatplanner splatplanner_maze.launch
+```
+
+**Classic**
+```
+roslaunch splatplanner nf_maze.launch
+```
+
+**Rapid**
+```
+roslaunch splatplanner rapid_frontier_maze.launch
+```
+
 # Example
 
 

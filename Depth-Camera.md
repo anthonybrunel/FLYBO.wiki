@@ -18,6 +18,7 @@ Basically, it loads an OBJ mesh and generates data based on the camera pose or t
 > * /camera/z_depth
 > * /camera/odom
 
+The source code is available [here](https://github.com/anthonybrunel/vulkan_depth_vision)
 
 # Install instruction
 Please checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)

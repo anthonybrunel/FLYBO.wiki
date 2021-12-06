@@ -1,6 +1,7 @@
 # Install instruction
 Please checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
 
+## FLYBO Dependencies
 **The following packages are required:**
 
 * [Depth Camera](https://github.com/anthonybrunel/FLYBO/wiki/Depth-Camera) 
@@ -10,6 +11,7 @@ cd ~/WORKSPACE/src
 git clone git@github.com:anthonybrunel/map_core.git
 ```
 
+## ROS Dependencies
 **Do not install python3-rosdep2, install python3-rosdep**
 
 ```

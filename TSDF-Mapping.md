@@ -2,7 +2,6 @@
 Please checkout [System Requierements & ROS Setup](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
 
 ### FLYBO Dependencies
-**The following packages are required:**
 
 * [Depth Camera](https://github.com/anthonybrunel/FLYBO/wiki/Depth-Camera) 
 * [Mapping](https://github.com/anthonybrunel/FLYBO/wiki/Mapping) 

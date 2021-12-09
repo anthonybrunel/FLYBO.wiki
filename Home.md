@@ -5,11 +5,12 @@ Welcome to the FLYBO wiki!
 2. [System Requirement](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
 3. [Depth Camera](https://github.com/anthonybrunel/FLYBO/wiki/Depth-Camera)
 4. [Mapping](https://github.com/anthonybrunel/FLYBO/wiki/Mapping)
-5. [TSDF Mapping](https://github.com/anthonybrunel/FLYBO/wiki/TSDF-Mapping)
-6. [SplatPlanner](https://github.com/anthonybrunel/FLYBO/wiki/SplatPlanner---Classic---Rapid)
-7. [NBVP](https://github.com/anthonybrunel/FLYBO/wiki/NBVP)
-8. [AEP](https://github.com/anthonybrunel/FLYBO/wiki/AEP)
-9. [ESM](https://github.com/anthonybrunel/FLYBO/wiki/ESM)
+5. [FLYBO Utils](https://github.com/anthonybrunel/FLYBO/wiki/FLYBO-Utils)
+6. [TSDF Mapping](https://github.com/anthonybrunel/FLYBO/wiki/TSDF-Mapping)
+7. [SplatPlanner](https://github.com/anthonybrunel/FLYBO/wiki/SplatPlanner---Classic---Rapid)
+8. [NBVP](https://github.com/anthonybrunel/FLYBO/wiki/NBVP)
+9. [AEP](https://github.com/anthonybrunel/FLYBO/wiki/AEP)
+10. [ESM](https://github.com/anthonybrunel/FLYBO/wiki/ESM)
 
 ## Overview
 

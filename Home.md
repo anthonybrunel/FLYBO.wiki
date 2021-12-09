@@ -7,6 +7,9 @@ Welcome to the FLYBO wiki!
 4. [Mapping](https://github.com/anthonybrunel/FLYBO/wiki/Mapping)
 5. [TSDF Mapping](https://github.com/anthonybrunel/FLYBO/wiki/TSDF-Mapping)
 6. [SplatPlanner](https://github.com/anthonybrunel/FLYBO/wiki/SplatPlanner---Classic---Rapid)
+7. [NBVP](https://github.com/anthonybrunel/FLYBO/wiki/NBVP)
+8. [SplatPlanner](https://github.com/anthonybrunel/FLYBO/wiki/AEP)
+9. [SplatPlanner](https://github.com/anthonybrunel/FLYBO/wiki/ESM)
 
 ## Overview
 

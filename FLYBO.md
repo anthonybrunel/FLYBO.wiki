@@ -6,8 +6,7 @@
 
 # Instructions
 
-## Pull required git repository in the workspace
-
+**required git repository**
 ```
 cd ~/WORKSPACE/src
 git clone git@github.com:anthonybrunel/FLYBO.git

@@ -7,7 +7,7 @@ Please checkout [System Requierements & ROS Setup](https://github.com/anthonybru
 * [Mapping](https://github.com/anthonybrunel/FLYBO/wiki/Mapping) 
 ```
 cd ~/WORKSPACE/src
-git clone git@github.com:anthonybrunel/map_core.git
+git clone git@github.com:anthonybrunel/FLYBO.git
 ```
 
 ### ROS Dependencies

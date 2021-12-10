@@ -1,6 +1,7 @@
 Welcome to the FLYBO wiki!
 
-## Table:
+## Table
+***
 1. [Datasets](https://github.com/anthonybrunel/FLYBO/wiki/Datasets)
 2. [System Requirement](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
 3. [FLYBO](https://github.com/anthonybrunel/FLYBO/wiki/FLYBO)

@@ -7,7 +7,7 @@ Please checkout [System Requierements & ROS Setup](https://github.com/anthonybru
 
 ```
 cd ~/WORKSPACE/src
-git clone git@github.com:anthonybrunel/tsdf_mapping.git
+git clone git@github.com:anthonybrunel/FLYBO.git
 ```
 
 **Do not install python3-rosdep2, install python3-rosdep**

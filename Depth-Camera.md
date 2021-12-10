@@ -26,7 +26,7 @@ Please checkout [System Requierements & ROS Setup](https://github.com/anthonybru
 
 ```
 cd ~/WORKSPACE/src
-git@github.com:anthonybrunel/vulkan_depth_vision.git
+git@github.com:anthonybrunel/FLYBO.git
 ```
 
 ```

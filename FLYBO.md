@@ -16,3 +16,18 @@ rosdep install --from-paths src --ignore-src -r -y --rosdistro=noetic
 cd ..
 catkin build
 ```
+
+Please download the datasets [here](https://drive.google.com/file/d/1-RZQbAvwqtydrg2PHvfipUo-F8K7V27U/view?usp=sharing) and unzip it in 
+FLYBO/flybo_utils/ressources/datasets
+
+Please run 
+```
+./path/to/FLYBO/flybo_utils/ressources/flybo_eval/setup_directory.sh
+```
+to setup where the downstream metrics of flybo will be save
+
+In each methods packages there is a roslaunch for each scene such as:
+```
+roslaunch splatplanner splatplanner_maze.launch
+```
+

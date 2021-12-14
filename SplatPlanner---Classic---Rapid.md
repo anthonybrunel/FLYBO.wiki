@@ -19,7 +19,7 @@ roslaunch splatplanner classic_maze.launch
 
 **Rapid**
 ```
-roslaunch splatplanner rapid_frontier_maze.launch
+roslaunch splatplanner rapid_maze.launch
 ```
 
 

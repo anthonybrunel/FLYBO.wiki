@@ -26,7 +26,7 @@ Run
 ```
 to setup where the **downstream metrics** of flybo will be save
 
-In each methods package there is a roslaunch for each scene such as:
+In each methods package, there is a roslaunch for each scene such as:
 ```
 roslaunch splatplanner splatplanner_maze.launch
 ```

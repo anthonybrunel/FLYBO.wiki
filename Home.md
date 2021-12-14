@@ -12,7 +12,7 @@ Welcome to the FLYBO wiki!
 ### Datasets
 8. [Datasets](https://github.com/anthonybrunel/FLYBO/wiki/Datasets)
 
-## Overview
+## Overview of the Experimental Framework
 
 ![Framework](http://flybo.org/images/2021/10/19/Diagram-sim.png)
 

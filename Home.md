@@ -1,7 +1,7 @@
 Welcome to the FLYBO wiki!
 
 ## Table
-1. [System Requirement](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
+1. [System requirements and setup](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
 2. [FLYBO](https://github.com/anthonybrunel/FLYBO/wiki/FLYBO)
 ### Methods
 3. [SplatPlanner & Classic & Rapid](https://github.com/anthonybrunel/FLYBO/wiki/SplatPlanner---Classic---Rapid)

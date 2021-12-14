@@ -17,17 +17,35 @@ cd ..
 catkin build
 ```
 
-Please download the datasets [here](https://drive.google.com/file/d/1-RZQbAvwqtydrg2PHvfipUo-F8K7V27U/view?usp=sharing) and unzip it in 
+Please download the **datasets** [here](https://drive.google.com/file/d/1-RZQbAvwqtydrg2PHvfipUo-F8K7V27U/view?usp=sharing) and unzip it in 
 FLYBO/flybo_utils/ressources/datasets
 
-Please run 
+Run 
 ```
 ./path/to/FLYBO/flybo_utils/ressources/flybo_eval/setup_directory.sh
 ```
-to setup where the downstream metrics of flybo will be save
+to setup where the **downstream metrics** of flybo will be save
 
-In each methods packages there is a roslaunch for each scene such as:
+In each methods package there is a roslaunch for each scene such as:
 ```
 roslaunch splatplanner splatplanner_maze.launch
+```
+```
+roslaunch splatplanner rapid_maze.launch
+```
+```
+roslaunch splatplanner classic_maze.launch
+```
+```
+roslaunch splatplanner esm_maze.launch
+```
+```
+roslaunch splatplanner esm_recon_maze.launch
+```
+```
+roslaunch splatplanner aep_maze.launch
+```
+```
+roslaunch splatplanner nbvp_maze.launch
 ```
 

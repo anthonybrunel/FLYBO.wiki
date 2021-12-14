@@ -3,7 +3,7 @@ Welcome to the FLYBO wiki!
 ## How to install and deploy the FLYBO environment
 1. [System requirements and dependencies](https://github.com/anthonybrunel/FLYBO/wiki/System-Requierements-&-ROS-Setup)
 2. [Experimental simulation framework](https://github.com/anthonybrunel/FLYBO/wiki/FLYBO)
-### How to install each Autonomous Exploration system
+#### How to install each Autonomous Exploration system
 3. [SplatPlanner & Classic & Rapid](https://github.com/anthonybrunel/FLYBO/wiki/SplatPlanner---Classic---Rapid)
 4. [NBVP](https://github.com/anthonybrunel/FLYBO/wiki/NBVP)
 5. [AEP](https://github.com/anthonybrunel/FLYBO/wiki/AEP)

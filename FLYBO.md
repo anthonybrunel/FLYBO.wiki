@@ -1,4 +1,4 @@
-# Containt
+# Contents
 * Depth Camera
 * Voxel Grid Mapping
 * TSDF Mapping

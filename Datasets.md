@@ -1,6 +1,6 @@
 # License, Terms of Use and Disclaimers
 
-Please refer to the following section regarding [license termes](http://www.flybo.org/index.php/license) before using any of the provided contents.
+Please refer to the following section regarding [license terms](http://www.flybo.org/index.php/license) before using any of the provided contents.
 
 # Download link
 

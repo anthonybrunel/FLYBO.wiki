@@ -27,6 +27,11 @@ To setup where the **downstream metrics** of flybo will be save (such as mesh, v
 
 # Examples
 
+```
+cd ~/WORKSPACE/src
+source devel
+```
+
 In each methods package, there is a **roslaunch** for each scene such as:
 ```
 roslaunch splatplanner splatplanner_maze.launch
